@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+body {
+
+    background-color: rgb(231, 255, 205);
+    font-family: Arial, Helveticsans-serif;
+    font-size: 20px;
+}
+
+h1{
+    color: rgb(187, 76, 76);
+}
+
+h2{
+        color: rgb(24, 17, 220);
+}
+ 
+p{
+    text-align: justify;
+}
+            

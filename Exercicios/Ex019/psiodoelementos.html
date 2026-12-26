@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>links</title>
+    <style>
+        body{
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        }
+        a{
+            color: brown;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:visited{
+            color: black;
+        }
+        a:hover{
+            text-decoration: underline;
+            color: rgb(13, 0, 255);
+        }
+        a:active{
+            color: blueviolet;
+        }
+        .especial::after{
+            content:"[link]";
+            color: rgb(158, 0, 0);
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <h1>Personalizando links</h1>
+    <ul>
+        <li><a href="https://gustavoguanabara.github.io" class="especial">reporcitorio git hub</a></li>
+        <li><a href="https://youtube.com/cursoemvideo" target="_blank">canal youtube</a></li>
+        <li><a href="http://www.cursoemvideo.com">site do curso em video</a></li>
+    </ul>
+</body>
+</html>
